@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <p class="mini-title">CLASSIC GAME</p>
+            <h1>TAŞ KAĞIT MAKAS</h1>
+            <p class="description">
+                Seçimini yap ve bilgisayara karşı mücadele et.
+            </p>
+        </header>
+
+        <section class="scoreboard">
+
+            <div class="score-box">
+                <span class="score-label">SEN</span>
+                <span id="player-score" class="score">0</span>
+            </div>
+
+            <div class="versus">VS</div>
+
+            <div class="score-box">
+                <span class="score-label">BİLGİSAYAR</span>
+                <span id="computer-score" class="score">0</span>
+            </div>
+
+        </section>
+
+        <section class="result-area">
+
+            <div class="choice-display">
+
+                <div class="player-choice">
+                    <span class="choice-owner">Sen</span>
+                    <div id="player-choice" class="choice-icon">❔</div>
+                </div>
+
+                <div class="battle-text">
+                    <span id="result-text">Seçimini yap</span>
+                </div>
+
+                <div class="computer-choice">
+                    <span class="choice-owner">Bilgisayar</span>
+                    <div id="computer-choice" class="choice-icon">❔</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="choices">
+
+            <button class="choice-button" data-choice="tas">
+                <span class="emoji">🪨</span>
+                <span class="choice-name">Taş</span>
+            </button>
+
+            <button class="choice-button" data-choice="kagit">
+                <span class="emoji">📄</span>
+                <span class="choice-name">Kağıt</span>
+            </button>
+
+            <button class="choice-button" data-choice="makas">
+                <span class="emoji">✂️</span>
+                <span class="choice-name">Makas</span>
+            </button>
+
+        </section>
+
+        <button id="reset-button" class="reset-button">
+            Oyunu Sıfırla
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+<div id="confetti-container"></div>
+</body>
+</html>
